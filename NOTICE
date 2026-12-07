@@ -1,0 +1,10 @@
+SuperPatchCore
+Copyright 2026 The SuperPatchCore authors
+
+This product is a modified version of PatchCore
+(https://github.com/amazon-science/patchcore-inspection), which carries the notice:
+
+  Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+PatchCore is licensed under the Apache License, Version 2.0 (see LICENSE).
+Files taken from PatchCore and changed for SuperPatchCore say so in their header.
